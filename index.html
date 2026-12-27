@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Valedouro Contabilidade | Contabilidade clara para pequenas empresas</title>
+  <meta name="description" content="Impostos, folha de pagamento e obrigações em dia, explicados sem complicação. Peça um orçamento pelo WhatsApp. Projeto demonstrativo de empresa fictícia.">
+  <!-- Empresa fictícia: fora dos buscadores. Em site de cliente, remover esta linha. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1C2433">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Valedouro Contabilidade">
+  <meta property="og:title" content="Contabilidade clara para quem está ocupado tocando a empresa">
+  <meta property="og:description" content="Projeto demonstrativo: landing page de um escritório de contabilidade fictício, com pedido de orçamento pelo WhatsApp.">
+  <meta property="og:url" content="https://douglassouza86.github.io/landing-page-contabilidade/">
+  <meta property="og:image" content="https://douglassouza86.github.io/landing-page-contabilidade/imagens/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Valedouro Contabilidade: contabilidade clara para quem está ocupado tocando a empresa">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>document.documentElement.classList.add('js', 'guia-presa');</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <p class="faixa dark">Projeto demonstrativo: empresa fictícia</p>
+
+  <header class="cabecalho dark">
+    <div class="limite cabecalho__linha">
+      <a class="logo" href="#topo" aria-label="Valedouro Contabilidade, voltar ao início">
+        <svg viewBox="4 6 40 36" width="42" height="38" aria-hidden="true"><path class="logo__vale" d="M9 17h8.5l7 14.5L21 39z"/><path class="logo__ouro" d="M39.5 8H31L17.8 35.2 21 39h4.2z"/></svg>
+        <span class="logo__nome">Valedouro<span>Contabilidade</span></span>
+      </a>
+
+      <a class="botao botao--menor cabecalho__pedir" href="#orcamento">Orçamento</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path class="menu-botao__abrir" d="M4 7h16M4 12h16M4 17h16"/><path class="menu-botao__fechar" d="M6 6l12 12M18 6L6 18"/></svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="botao botao--menor" href="#orcamento">Pedir orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="abertura dark" id="topo">
+      <div class="abertura__palco">
+        <svg class="abertura__vale" viewBox="4 6 40 36" aria-hidden="true"><path d="M9 17h8.5l7 14.5L21 39zM39.5 8H31L17.8 35.2 21 39h4.2z"/></svg>
+        <div class="limite abertura__texto">
+          <h1>Contabilidade <span class="marca" data-texto="clara">clara</span> para quem está ocupado tocando a empresa.</h1>
+          <p>Cuidamos dos impostos, da folha e das obrigações, e explicamos tudo sem complicação.</p>
+          <a class="botao" href="#orcamento">Pedir orçamento pelo WhatsApp</a>
+        </div>
+        <img class="abertura__figura" src="imagens/figura-816.webp"
+             srcset="imagens/figura-420.webp 420w, imagens/figura-816.webp 816w"
+             sizes="(min-width: 900px) 460px, 230px" width="816" height="1140" fetchpriority="high"
+             alt="Dona de uma padaria, de avental dourado, com um tablet nas mãos">
+      </div>
+
+      <div class="limite">
+        <form class="inicio light" id="inicio" aria-labelledby="inicio-titulo">
+          <div class="inicio__topo">
+            <h2 id="inicio-titulo">Comece seu orçamento</h2>
+            <p>Escolha as duas opções. Depois é só colocar seu nome e enviar pelo WhatsApp.</p>
+          </div>
+          <div class="campo">
+            <label for="inicio-tipo">Tipo de empresa</label>
+            <select id="inicio-tipo" name="tipo">
+              <option value="">Selecione</option>
+              <option value="abrir">Ainda vou abrir</option>
+              <option value="MEI">MEI</option>
+              <option value="microempresa">Microempresa (ME)</option>
+              <option value="pequeno porte">Pequeno porte (EPP)</option>
+              <option value="outro">Outro tipo</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="inicio-servico">Serviço desejado</label>
+            <select id="inicio-servico" name="servico">
+              <option value="">Selecione</option>
+              <option value="abertura de empresa">Abertura de empresa</option>
+              <option value="impostos e obrigações fiscais">Fiscal (impostos)</option>
+              <option value="folha de pagamento">Folha de pagamento</option>
+              <option value="BPO financeiro">BPO financeiro</option>
+              <option value="nao-sei">Ainda não sei</option>
+            </select>
+          </div>
+          <button class="botao" type="submit">Continuar<svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao limite" id="servicos">
+      <div class="secao__topo">
+        <h2>O que fazemos pela sua empresa</h2>
+        <p>Contrate só o que precisa agora e acrescente o resto quando fizer sentido.</p>
+      </div>
+      <ul class="servicos">
+        <li class="servico">
+          <h3>Abertura de empresa</h3>
+          <p>Ajudamos a escolher o tipo de empresa e o regime de impostos, e cuidamos do registro até o CNPJ sair.</p>
+          <a href="#orcamento" data-servico="abertura de empresa"><span>Pedir orçamento</span><span class="so-leitor"> de abertura de empresa</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </li>
+        <li class="servico">
+          <h3>Fiscal</h3>
+          <p>Calculamos os impostos, enviamos as declarações e mandamos cada guia com o valor explicado.</p>
+          <a href="#orcamento" data-servico="impostos e obrigações fiscais"><span>Pedir orçamento</span><span class="so-leitor"> do serviço fiscal</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </li>
+        <li class="servico">
+          <h3>Folha de pagamento</h3>
+          <p>Salários, férias, admissões e desligamentos calculados e entregues antes do vencimento.</p>
+          <a href="#orcamento" data-servico="folha de pagamento"><span>Pedir orçamento</span><span class="so-leitor"> de folha de pagamento</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </li>
+        <li class="servico">
+          <h3>BPO financeiro</h3>
+          <p>É a rotina financeira feita por nós: contas a pagar e a receber, cobranças e conferência do extrato.</p>
+          <a href="#orcamento" data-servico="BPO financeiro"><span>Pedir orçamento</span><span class="so-leitor"> de BPO financeiro</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Guia explicada: a rolagem só troca data-passo; todo o movimento está no CSS. -->
+    <section class="guia dark" id="diferenciais" data-passo="0">
+      <div class="guia__palco">
+        <div class="limite guia__grade">
+          <div class="guia__textos">
+            <h2>Você entende cada número antes de decidir</h2>
+            <div class="guia__passos">
+              <p class="guia__passo" data-n="0">Contabilidade não precisa ser um envelope de guias no fim do mês. Aqui ela vira conversa.</p>
+              <div class="guia__passo" data-n="1"><h3>Sem contabilês</h3><p>Cada sigla da guia chega traduzida. Você sabe para onde vai o dinheiro.</p></div>
+              <div class="guia__passo" data-n="2"><h3>Contato direto</h3><p>Quem cuida da sua empresa explica o que mudou, sem você repetir a história a cada mensagem.</p></div>
+              <div class="guia__passo" data-n="3"><h3>Prazos avisados</h3><p>Vencimentos e documentos pendentes são lembrados com antecedência.</p></div>
+            </div>
+            <div class="guia__progresso" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+
+          <figure class="papel light" aria-label="Exemplo de guia de impostos, com valores ilustrativos">
+            <p class="papel__topo"><strong>Guia de impostos</strong><span>Exemplo ilustrativo</span></p>
+            <dl class="papel__dados">
+              <div><dt>Período de apuração</dt><dd>11/2026</dd></div>
+              <div><dt>Vencimento</dt><dd class="papel__data">21/12/2026
+                <svg class="circulo" viewBox="0 0 150 54" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M112 7C74-1 14 4 6 25c-7 19 40 26 78 24 36-2 63-12 61-27C143 8 100 3 62 7"/></svg></dd></div>
+            </dl>
+            <table class="papel__tabela" aria-label="Impostos da guia: sigla, significado e valor em reais">
+              <tr><th scope="row">IRPJ</th><td><span class="termo"><span class="termo__tecnico">Imp. de Renda Pessoa Jurídica</span><span class="termo__claro">Imposto de renda da empresa</span></span></td><td class="papel__valor">33,00</td></tr>
+              <tr><th scope="row">CSLL</th><td><span class="termo"><span class="termo__tecnico">Contrib. Social s/ Lucro Líquido</span><span class="termo__claro">Contribuição sobre o lucro</span></span></td><td class="papel__valor">21,00</td></tr>
+              <tr><th scope="row">COFINS</th><td><span class="termo"><span class="termo__tecnico">Contrib. p/ Seguridade Social</span><span class="termo__claro">Saúde e previdência públicas</span></span></td><td class="papel__valor">76,44</td></tr>
+              <tr><th scope="row">PIS</th><td><span class="termo"><span class="termo__tecnico">Programa de Integração Social</span><span class="termo__claro">Seguro-desemprego e abono</span></span></td><td class="papel__valor">16,56</td></tr>
+              <tr><th scope="row">CPP</th><td><span class="termo"><span class="termo__tecnico">Contrib. Previdenciária Patronal</span><span class="termo__claro">INSS pago pela empresa</span></span></td><td class="papel__valor">249,00</td></tr>
+              <tr><th scope="row">ICMS</th><td><span class="termo"><span class="termo__tecnico">Imposto s/ Circ. de Mercadorias</span><span class="termo__claro">Imposto estadual sobre vendas</span></span></td><td class="papel__valor">204,00</td></tr>
+            </table>
+            <p class="papel__total"><span>Total a pagar</span><strong>R$ 600,00</strong></p>
+            <p class="papel__recado">O valor subiu porque você vendeu mais em novembro. Quer ver a conta?</p>
+            <p class="papel__lembrete">Avisado em 14/12</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao limite" id="como-funciona">
+      <div class="secao__topo">
+        <h2>Do primeiro contato ao trabalho em dia</h2>
+      </div>
+      <ol class="passos">
+        <li><h3>Conte o que precisa</h3><p>Preencha o formulário abaixo. Ele monta a mensagem e abre o WhatsApp para você enviar.</p></li>
+        <li><h3>Receba a proposta</h3><p>Entendemos a situação da empresa e enviamos o que será feito, com o valor combinado.</p></li>
+        <li><h3>Comece com um plano</h3><p>Organizamos os documentos e você recebe um calendário com os próximos prazos.</p></li>
+      </ol>
+    </section>
+
+    <section class="secao duvidas" id="duvidas">
+      <div class="limite duvidas__coluna">
+        <div class="secao__topo">
+          <h2>Dúvidas comuns</h2>
+          <p>Não achou a sua? Escreva no campo de mensagem do orçamento.</p>
+        </div>
+        <div>
+          <details>
+            <summary>Posso trocar de contador no meio do ano?</summary>
+            <p>Pode, em qualquer mês. Pedimos os documentos ao contador atual e organizamos a passagem. Antes, confira se o seu contrato prevê aviso prévio.</p>
+          </details>
+          <details>
+            <summary>Quais documentos preciso para começar?</summary>
+            <p>Em geral, o contrato social ou o certificado do MEI, as últimas declarações e os dados dos funcionários, se houver. Para abrir uma empresa, comece com documento pessoal e comprovante de endereço.</p>
+          </details>
+          <details>
+            <summary>MEI precisa de contador?</summary>
+            <p>A lei não obriga. A ajuda costuma valer a pena quando há funcionário, quando o faturamento se aproxima do limite ou quando você pensa em virar microempresa.</p>
+          </details>
+          <details>
+            <summary>O atendimento pode ser a distância?</summary>
+            <p>Sim. Documentos, dúvidas e reuniões podem ser resolvidos pela internet.</p>
+          </details>
+          <details>
+            <summary>Como o preço é definido?</summary>
+            <p>Depende do tipo de empresa, do volume de notas, do número de funcionários e dos serviços escolhidos. O valor é combinado antes de começar.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao limite orcamento" id="orcamento" tabindex="-1">
+      <div class="secao__topo">
+        <h2>Peça seu orçamento</h2>
+        <p>Leva menos de um minuto. Você confere a mensagem no WhatsApp antes de enviar.</p>
+        <p class="direto">Prefere escrever do seu jeito?
+          <a href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20contabilidade." target="_blank" rel="noopener">Ir direto para o WhatsApp<span class="so-leitor"> (abre em nova aba)</span></a>
+        </p>
+      </div>
+
+      <form class="formulario" id="formulario" novalidate>
+        <div class="formulario__campos">
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="80" required aria-describedby="erro-nome">
+          <p class="erro" id="erro-nome" hidden>Escreva seu nome.</p>
+        </div>
+        <div class="campo">
+          <label for="tipo">Tipo de empresa</label>
+          <select id="tipo" name="tipo" required aria-describedby="erro-tipo">
+            <option value="">Selecione</option>
+            <option value="abrir">Ainda vou abrir</option>
+            <option value="MEI">MEI</option>
+            <option value="microempresa">Microempresa (ME)</option>
+            <option value="pequeno porte">Pequeno porte (EPP)</option>
+            <option value="outro">Outro tipo</option>
+          </select>
+          <p class="erro" id="erro-tipo" hidden>Escolha o tipo de empresa.</p>
+        </div>
+        <div class="campo">
+          <label for="servico">Serviço desejado</label>
+          <select id="servico" name="servico" required aria-describedby="erro-servico">
+            <option value="">Selecione</option>
+            <option value="abertura de empresa">Abertura de empresa</option>
+            <option value="impostos e obrigações fiscais">Fiscal (impostos)</option>
+            <option value="folha de pagamento">Folha de pagamento</option>
+            <option value="BPO financeiro">BPO financeiro</option>
+            <option value="nao-sei">Ainda não sei</option>
+          </select>
+          <p class="erro" id="erro-servico" hidden>Escolha um serviço ou "Ainda não sei".</p>
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem <span>(opcional)</span></label>
+          <textarea id="mensagem" name="mensagem" rows="3" maxlength="500" aria-describedby="contador"></textarea>
+          <p class="contador" id="contador"></p>
+        </div>
+        </div>
+        <div class="previa dark">
+          <h3 id="previa-titulo">Sua mensagem, como ela vai chegar</h3>
+          <p class="previa__balao light" role="group" aria-labelledby="previa-titulo">Olá! Meu nome é <span data-parte="nome">[seu nome]</span>.<br><span data-parte="empresa">Tenho uma empresa do tipo [tipo]</span> e <span data-parte="pedido">gostaria de um orçamento para [serviço]</span>.<span data-parte="mensagem"></span></p>
+          <button class="botao" type="submit">Pedir orçamento pelo WhatsApp</button>
+          <p class="retorno" id="retorno" role="status"></p>
+          <p class="privacidade">Esta página não guarda seus dados nem os envia a um servidor. Eles só vão para a mensagem que você decide enviar.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape dark">
+    <div class="limite rodape__grade">
+      <div>
+        <p class="logo logo--claro">
+          <svg viewBox="4 6 40 36" width="42" height="38" aria-hidden="true"><path class="logo__vale" d="M9 17h8.5l7 14.5L21 39z"/><path class="logo__ouro" d="M39.5 8H31L17.8 35.2 21 39h4.2z"/></svg>
+          <span class="logo__nome">Valedouro<span>Contabilidade</span></span>
+        </p>
+        <p>Contabilidade clara para pequenas empresas.</p>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <p>Cidade Exemplo, Brasil</p>
+        <p>contato@valedouro.example</p>
+        <p>Segunda a sexta, das 9h às 18h</p>
+      </div>
+      <div>
+        <h2>Sobre esta página</h2>
+        <p>Empresa, logo e dados são fictícios. Em um site real, CNPJ, registro no CRC, telefone e endereço apareceriam aqui.</p>
+      </div>
+    </div>
+    <p class="limite rodape__credito">Página desenvolvida por <a href="https://github.com/Douglassouza86" target="_blank" rel="noopener">Douglas<span class="so-leitor"> (GitHub, abre em nova aba)</span></a></p>
+  </footer>
+</body>
+</html>
