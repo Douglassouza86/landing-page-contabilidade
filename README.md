@@ -26,7 +26,7 @@ Quem tem uma empresa pequena recebe guias cheias de siglas e nem sempre entende 
 
 ## Destaques técnicos
 
-- **Leve:** cerca de 105 KB no primeiro carregamento no celular, sem nenhuma biblioteca.
+- **Leve:** cerca de 70 KB transferidos no primeiro carregamento no celular, sem nenhuma biblioteca.
 - **Acessível:** funciona pelo teclado, com foco visível, erros em texto e contraste mínimo de 4,5:1. O conteúdo continua legível sem JavaScript.
 - **Adaptável:** testada de 320 a 1920 px. Com a letra do navegador em 200%, a guia deixa de ficar fixa para não cortar o texto.
 - **Movimento com função:** as animações explicam ou confirmam uma ação e são reduzidas para quem prefere menos movimento.
@@ -34,11 +34,11 @@ Quem tem uma empresa pequena recebe guias cheias de siglas e nem sempre entende 
 
 ## Lighthouse
 
-Modo celular, Lighthouse 13.9, medido em servidor local em 27/12/2026 (mediana de 5 execuções).
+Modo celular, Lighthouse 13.9, medido na página publicada em 27/12/2026 (mediana de 5 execuções).
 
 | Desempenho | Acessibilidade | Práticas recomendadas | SEO |
 |:---:|:---:|:---:|:---:|
-| 99 | 100 | 100 | 63 |
+| 97 | 100 | 100 | 63 |
 
 A nota de SEO é baixa de propósito: como a empresa não existe, a página usa `noindex` para ficar fora dos buscadores. Esse foi o único item de SEO reprovado. No site de um cliente, basta remover essa linha.
 
